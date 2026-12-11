@@ -1,0 +1,226 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f9ff;
+  color: #1e293b;
+}
+
+.cabecalho-lavanderia {
+  background-color: #0284c7;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #38bdf8;
+}
+
+.cabecalho-lavanderia h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.usuario-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.usuario-box button {
+  background-color: white;
+  color: #0284c7;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.layout-principal {
+  display: flex;
+  min-height: 580px;
+}
+
+.menu-lavanderia {
+  width: 210px;
+  background-color: #e0f2fe;
+  padding: 20px;
+  border-right: 2px solid #bae6fd;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-lavanderia h3 {
+  margin-top: 0;
+  color: #0369a1;
+}
+
+.menu-lavanderia button {
+  background-color: white;
+  color: #0369a1;
+  border: 1px solid #7dd3fc;
+  padding: 10px;
+  text-align: left;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.menu-lavanderia button:hover {
+  background-color: #bae6fd;
+}
+
+.menu-lavanderia button.ativo {
+  background-color: #0284c7;
+  color: white;
+  font-weight: bold;
+}
+
+.conteudo-principal {
+  flex: 1;
+  padding: 25px;
+}
+
+.conteudo-principal h2 {
+  margin-top: 0;
+  color: #0369a1;
+}
+
+.tela-login {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #bae6fd;
+}
+
+.caixa-login {
+  background-color: white;
+  padding: 30px;
+  width: 330px;
+  border-radius: 10px;
+  border: 2px solid #38bdf8;
+}
+
+.caixa-login h2 {
+  margin-top: 0;
+  margin-bottom: 5px;
+  color: #0284c7;
+}
+
+.caixa-login p {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.campo-item {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.campo-item label {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.campo-item input,
+.campo-item select {
+  padding: 9px;
+  border: 1px solid #93c5fd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.btn-azul {
+  background-color: #0284c7;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 100%;
+}
+
+.btn-azul:hover {
+  background-color: #0369a1;
+}
+
+.grade-cartoes {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.cartao-info {
+  background-color: white;
+  border: 1px solid #bae6fd;
+  border-bottom: 4px solid #0284c7;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1;
+}
+
+.cartao-info p {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #475569;
+}
+
+.cartao-info h3 {
+  margin: 0;
+  font-size: 28px;
+  color: #0284c7;
+}
+
+.form-bloco {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #bae6fd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  max-width: 420px;
+}
+
+.tabela-lavanderia {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.tabela-lavanderia th,
+.tabela-lavanderia td {
+  border: 1px solid #cbd5e1;
+  padding: 10px;
+  text-align: left;
+}
+
+.tabela-lavanderia th {
+  background-color: #0284c7;
+  color: white;
+}
+
+.btn-excluir {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-pronto {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
